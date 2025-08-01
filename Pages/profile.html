@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile</title>
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <!-- navbar-->
+    <nav class="nav__container">
+      <div class="left__nav">
+        <span class="name">Market</span>
+        <span class="logo"><ion-icon name="logo-medium"></ion-icon></span>
+      </div>
+      <div class="mobile__nav">
+        <ion-icon name="menu-outline"></ion-icon>
+      </div>
+      <div class="right__nav">
+        <a href="../index.html" class="home">
+          <span class="name">Home</span>
+          <span class="logo"><ion-icon name="home"></ion-icon></span>
+        </a>
+        <a href="products.html" class="products">
+          <span class="name">Products</span>
+          <span class="logo"><ion-icon name="bag-handle"></ion-icon></span>
+        </a>
+        <a href="single_product.html" class="single_product">
+          <span class="name">Single Product</span>
+          <span class="logo"><ion-icon name="shirt"></ion-icon></span>
+        </a>
+        <a href="register.html" class="register">
+          <span class="name">Register</span>
+          <span class="logo"><ion-icon name="log-in"></ion-icon></span>
+        </a>
+        <a href="profile.html" class="profile">
+          <span class="name">Profile</span>
+          <span class="logo"><ion-icon name="person"></ion-icon></span>
+        </a>
+      </div>
+    </nav>
+    <!--End of navbar-->
+
+    <section class="account__section">
+      <div class="profile-card">
+        <h2>Your Profile</h2>
+        <p>
+          <strong>First Name: </strong><span id="profile-first-name"></span>
+        </p>
+        <p><strong>Last Name: </strong><span id="profile-last-name"></span></p>
+        <p><strong>E-Mail: </strong><span id="profile-email"></span></p>
+      </div>
+    </section>
+    <script src="register.js"></script>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>
